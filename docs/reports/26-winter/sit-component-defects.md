@@ -7,6 +7,8 @@ prompt to remove the marker and close the entry.
 
 ## SIT-spn-line-full-process-005: a failed parallel step hides the sibling step result
 
+- **Issue**: [integration-test#59](https://github.com/project-openan/integration-test/issues/59) (open; severity to be assigned at the review).
+
 - **Component**: workflow-exec-engine 0.1.2 (the SDK runner and executor shipped in
   `orchestration-center/.venv`) and the center's built-in Host Agent (`host_agent/`).
   - Component checkout and commit: `orchestration-center` at `02ca666e19b964fcc79ad7d3b3f79cf841712c0a`.
